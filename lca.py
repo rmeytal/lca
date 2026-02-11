@@ -1,4 +1,6 @@
-def lca(M: int, a: int, b: int, N: int, L: int) -> int:
+from typing import Iterator
+
+def lca(M: int, a: int, b: int, N: int, L: int) -> Iterator[int]:
     '''
     yields random values based on lca generator
     '''
